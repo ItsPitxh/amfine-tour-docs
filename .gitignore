@@ -1,3 +1,7 @@
+# macOS
+.DS_Store
+
+# Microsoft Office temporary lock files
 # Ignore everything at repository root by default
 /*
 
