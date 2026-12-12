@@ -1,6 +1,12 @@
-# macOS
-.DS_Store
+# Ignore everything at repository root by default
+/*
 
-# Microsoft Office temporary lock files
+# Allowlist only .gitignore, Documents/, and assets/
+!/.gitignore
+!/Documents/
+!/assets/
+
+# Ignore OS metadata and Office temporary lock files inside allowlisted directories
+.DS_Store
 ~$*
 *.tmp
